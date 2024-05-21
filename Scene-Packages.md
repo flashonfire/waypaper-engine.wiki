@@ -9,7 +9,7 @@ This is a proprietary format built like this :
 | Number of files | unsigned int (4 bytes)                                     |
 | File Entries    | x bytes                                                    |
 
-## File Rntries
+## File Entries
 
 | Name                                              | Type                                                       |
 |---------------------------------------------------|------------------------------------------------------------|
