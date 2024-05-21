@@ -7,9 +7,9 @@ This is a proprietary format built like this :
 |-----------------|------------------------------------------------------------|
 | Package Version | String (string length encoded on 4 bytes at the beginning) |
 | Number of files | unsigned int (4 bytes)                                     |
-| Files           | x bytes                                                    |
+| File Entries    | x bytes                                                    |
 
-## Each file entry is like this
+## File Rntries
 
 | Name                                              | Type                                                       |
 |---------------------------------------------------|------------------------------------------------------------|
